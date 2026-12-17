@@ -337,6 +337,7 @@
         "Collect Lootables",
         "Auto Raid",
         "Auto Dungeon",
+        "Complete Christmas Quests",
         "Auto Quest",
         "Travel to Namek",
         "Travel to Earth",
@@ -491,7 +492,8 @@
         "Fused Justice": true,
         "Frieza Raid": true,
         "Moro Raid": true,
-        "MetaCooler Raid": true
+        "MetaCooler Raid": true,
+        "Grinch Raid": true
       },
       "multi": true,
       "selectedValues": [
@@ -503,7 +505,8 @@
         "Fused Justice",
         "Frieza Raid",
         "Moro Raid",
-        "MetaCooler Raid"
+        "MetaCooler Raid",
+        "Grinch Raid"
       ]
     },
     {

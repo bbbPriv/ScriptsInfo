@@ -9,30 +9,30 @@
   "PrebuiltConfigurations": [
     {
       "Name": "PvP",
-      "Version": 3,
+      "Version": 4,
       "Url": "https://raw.githubusercontent.com/bbbPriv/ScriptsInfo/refs/heads/main/PrebuiltConfigs/PvP.json"
     },
     {
       "Name": "Fast Auto Raid & Dungeon",
-      "Version": 1,
+      "Version": 2,
       "AutoRefill": true,
       "Url": "https://raw.githubusercontent.com/bbbPriv/ScriptsInfo/refs/heads/main/PrebuiltConfigs/Fast%20Auto%20Raid%20%26%20Dungeon.json"
     },
     {
       "Name": "Full Auto Raid & Dungeon",
-      "Version": 1,
+      "Version": 2,
       "AutoRefill": true,
       "Url": "https://raw.githubusercontent.com/bbbPriv/ScriptsInfo/refs/heads/main/PrebuiltConfigs/Full%20Auto%20Raid%20%26%20Dungeon.json"
     },
     {
       "Name": "Auto Quest & Auto Capsule Farm",
-      "Version": 2,
+      "Version": 3,
       "AutoRefill": true,
       "Url": "https://raw.githubusercontent.com/bbbPriv/ScriptsInfo/refs/heads/main/PrebuiltConfigs/Auto%20Quest%20%26%20Auto%20Capsule%20Farm.json"
     },
     {
       "Name": "Combat Blatant",
-      "Version": 3,
+      "Version": 4,
       "Url": "https://raw.githubusercontent.com/bbbPriv/ScriptsInfo/refs/heads/main/PrebuiltConfigs/Combat%20Blatant.json"
     }
   ]
