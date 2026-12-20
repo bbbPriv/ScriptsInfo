@@ -703,12 +703,12 @@
     {
       "idx": "AntiKnockbackToggle",
       "type": "Toggle",
-      "value": true
+      "value": false
     },
     {
       "idx": "AntiLegitMiss",
       "type": "Toggle",
-      "value": true
+      "value": false
     },
     {
       "idx": "AntiLegitMissDashes",

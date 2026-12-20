@@ -9,7 +9,7 @@
   "PrebuiltConfigurations": [
     {
       "Name": "PvP",
-      "Version": 4,
+      "Version": 5,
       "Url": "https://raw.githubusercontent.com/bbbPriv/ScriptsInfo/refs/heads/main/PrebuiltConfigs/PvP.json"
     },
     {
