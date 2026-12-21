@@ -4,5 +4,12 @@
   "UILibraryVersion": "V3.4",
   "LastScriptUpdate": "Last Update: 07/12/2026",
   "LatestScriptUpdateDate": "2026-11-10T02:15:00Z",
-  "ChangeLog": "Initial BOOGA HUB release."
+  "ChangeLog": "Initial BOOGA HUB release.",
+  "PrebuiltConfigurations": [
+    {
+      "Name": "PvP",
+      "Version": 1,
+      "Url": "https://raw.githubusercontent.com/bbbPriv/ScriptsInfo/refs/heads/main/PrebuiltConfigs/Booga%20Booga/PvP.json"
+    }
+  ]
 }
