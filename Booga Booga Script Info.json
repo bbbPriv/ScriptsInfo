@@ -8,7 +8,7 @@
   "PrebuiltConfigurations": [
     {
       "Name": "PvP",
-      "Version": 2,
+      "Version": 3,
       "Url": "https://raw.githubusercontent.com/bbbPriv/ScriptsInfo/refs/heads/main/PrebuiltConfigs/Booga%20Booga/PvP.json"
     }
   ]
